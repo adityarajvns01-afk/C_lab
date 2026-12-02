@@ -29,8 +29,7 @@ int main()
         scanf("%d", &s.roll);
 
         printf("Name: ");
-        scanf(" %[^
-]", s.name);
+        scanf(" %[^\n]", s.name);
 
         printf("Marks: ");
         scanf("%f", &s.marks);

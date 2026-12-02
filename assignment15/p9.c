@@ -33,12 +33,10 @@ int main()
         scanf("%d", &e.id);
 
         printf("Name: ");
-        scanf(" %[^
-]", e.name);
+        scanf(" %[^\n]", e.name);
 
         printf("Department: ");
-        scanf(" %[^
-]", e.department);
+        scanf(" %[^\n]", e.department);
 
         printf("Salary: ");
         scanf("%f", &e.salary);
