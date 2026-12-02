@@ -20,8 +20,7 @@ int main()
     scanf("%d", &roll);
 
     printf("Enter student name: ");
-    scanf(" %[^
-]", name);
+    scanf(" %[^\n]", name);
 
     printf("Enter marks: ");
     scanf("%f", &marks);

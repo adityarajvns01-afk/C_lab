@@ -16,15 +16,13 @@ int main()
     }
 
     printf("Enter student name: ");
-    scanf(" %[^
-]", name);
+    scanf(" %[^\n]", name);
 
     printf("Enter roll number: ");
     scanf("%d", &roll);
 
     printf("Enter course name: ");
-    scanf(" %[^
-]", course);
+    scanf(" %[^\n]", course);
 
     printf("Enter marks in three subjects: ");
     scanf("%f %f %f", &m1, &m2, &m3);
